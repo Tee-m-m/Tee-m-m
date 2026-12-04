@@ -16,12 +16,7 @@
 
 <img src="assets/h-stats.svg" alt="GitHub Stats" width="100%">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=Tee-m-m&show_icons=true&hide_border=false&bg_color=00000000&title_color=e6ecf7&text_color=aeb8cc&icon_color=9fb0cf&border_color=4a5366&ring_color=cfd8ea">
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tee-m-m&layout=compact&hide_border=false&bg_color=00000000&title_color=e6ecf7&text_color=aeb8cc&border_color=4a5366">
-
-<img src="https://streak-stats.demolab.com?user=Tee-m-m&background=00000000&border=4a5366&ring=cfd8ea&fire=9fd8ff&currStreakNum=e6ecf7&sideNums=e6ecf7&currStreakLabel=cfd8ea&sideLabels=aeb8cc&dates=8f9bb3">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tee-m-m&bg_color=0d1117&color=cfd8ea&line=9fb0cf&point=ffffff&area=true&area_color=6f8cff&hide_border=true" width="100%">
+<img src="https://streak-stats.demolab.com?user=Tee-m-m&background=00000000&border=4a5366&ring=cfd8ea&fire=9fd8ff&currStreakNum=e6ecf7&sideNums=e6ecf7&currStreakLabel=cfd8ea&sideLabels=aeb8cc&dates=8f9bb3&v=2">
 
 <img src="assets/h-visitors.svg" alt="Profile Visitors" width="100%">
 
