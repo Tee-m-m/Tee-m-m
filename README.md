@@ -16,7 +16,7 @@
 
 <img src="assets/h-stats.svg" alt="GitHub Stats" width="100%">
 
-<img src="https://streak-stats.demolab.com?user=Tee-m-m&background=00000000&border=4a5366&ring=cfd8ea&fire=9fd8ff&currStreakNum=e6ecf7&sideNums=e6ecf7&currStreakLabel=cfd8ea&sideLabels=aeb8cc&dates=8f9bb3&v=2">
+<img src="assets/stats.svg" alt="GitHub contribution stats" width="100%">
 
 <img src="assets/h-visitors.svg" alt="Profile Visitors" width="100%">
 
